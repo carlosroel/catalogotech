@@ -277,7 +277,7 @@ fun PantallaLista(
             // Sección horizontal con LazyRow
             item(key = "seccion_destacados") {
                 Text(
-                    text = "Destacados",
+                    text = "Destacados.",
                     style = MaterialTheme.typography.titleMedium,
                     fontWeight = FontWeight.Bold
                 )
